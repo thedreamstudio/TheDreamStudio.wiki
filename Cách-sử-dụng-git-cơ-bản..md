@@ -49,7 +49,7 @@ git commit -m ‘first commit’
 
 git remote add github git://github.com/thedreamstudio/TheDreamStudio.git
 
-# ở đây github là tên mình gán cho link git@github.com:bongnv/co-toan.git dùng cho tiện. Có thể thay đổi tùy ý.
+ở đây github là tên mình gán cho link git://github.com/thedreamstudio/TheDreamStudio.git dùng cho tiện. Có thể thay đổi tùy ý.
 
 git push -u github master
 
